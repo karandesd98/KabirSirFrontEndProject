@@ -1,0 +1,46 @@
+#bgImage{
+    height: 300px;
+    background-image: linear-gradient(45deg,rgba(0,0,0,0.5)) , url('https://www.bing.com/th?id=OADD2.8452612233789_1VHBBQM0TXD1TMHTYL&pid=21.2&c=17&roil=0&roit=0&roir=1&roib=1&w=300&h=157&dynsize=1&qlt=90&dpr=2.00');
+    background-size: 100% 100%;
+    background-position: center;
+    position: relative;
+}
+
+#userImg{
+    border-radius: 50%;
+    position: absolute;
+    top: 185px;
+    left: 45%;
+}
+
+#userInfo h1{
+    text-align: center;
+    margin-top: 90px;
+    margin-left: 100px;
+    color: darkgreen;
+}
+
+#userInfo h4{
+    text-align: center;
+    margin-left: 100px;
+    color: rgb(128, 107, 210);
+}
+
+#userInfo p{
+    width: 80%;
+    font-size: 20px;
+    margin: 10px auto;
+}
+
+#logos{
+    margin: 20px auto;
+    width: 50%;
+    display: flex;
+    justify-content:  space-evenly;
+}
+
+#fixedWP img{
+position: fixed;
+right: 30px;
+bottom: 30px;
+}
