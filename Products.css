@@ -1,0 +1,43 @@
+.filtersClass{
+    box-shadow: 0 0 10px white;
+    height: 122px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.filterContainerDiv{
+    width: 80%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.filterImg{
+height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  margin-top: 20px;
+}
+
+.imageFilter{
+    text-align: center;
+}
+
+#allProducts{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.btn{
+  padding: 9px 25px;
+  margin: 10px auto;
+  background-color: #008014d9;
+  color: white;
+  border-radius: 10%;
+  box-shadow: 0 0 10px #c62f49;
+}

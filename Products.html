@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title>Product Page</title>
-        <link rel="stylesheet" href="./Home.css" />
-        <link rel="stylesheet" href="./Nav.css" />
-        <script src="./Home.js" ></script>
-    </head>
-    <body>
+
+<head>
+    <title>Product Page</title>
+    <link rel="stylesheet" href="./Products.css" />
+    <link rel="stylesheet" href="./Nav.css" />
+    <script src="./Home.js"></script>
+    <script src="./products.js"></script>
+</head>
+
+<body onload="getAllProducts()">
     <header>
         <div id="nav">
             <div id="brand">
@@ -26,10 +29,50 @@
     </header>
 
     <main>
-      <div class="wrapperClass">
-       <h1 onclick="changeTextAndBackground()">Spark Bit Smiles With Every Play Time.</h1>
-       <p>The Excellence in People Leadership Award enables us to recognize and celebrate exemplary leadership among People Managers who have gone the extra mile, driving teams and our organizational goals with passion and purpose.</p>
-      </div>
+        <div class="filtersClass">
+            <div class="filterContainerDiv">
+
+                <div class="imageFilter">
+                    <img class="filterImg"
+                        src="https://www.bing.com/th?id=OADD2.7834089552474_1QDJ9D53LDMLE1V73J&pid=21.2&c=17&roil=0.026&roit=0&roir=0.9753&roib=1&w=334&h=184&dynsize=1&qlt=90&dpr=1.50" />
+                    <h4>All</h4>
+                </div>
+
+                <div class="imageFilter">
+                    <img class="filterImg"
+                        src="https://th.bing.com/th?id=ORMS.c348496eb3723187a72de22fbd25a3a8&pid=Wdp&w=312&h=172&qlt=90&c=1&rs=1&dpr=1.5&p=0" />
+                    <h4>Cricket</h4>
+                </div>
+
+                <div class="imageFilter">
+                    <img class="filterImg"
+                        src="https://th.bing.com/th?id=ORMS.ab3efc76153a761c667a71cf79290002&pid=Wdp&w=312&h=172&qlt=90&c=1&rs=1&dpr=1.5&p=0" />
+                    <h4>Movie</h4>
+                </div>
+
+                <div class="imageFilter">
+                    <img class="filterImg"
+                        src="https://th.bing.com/th?id=ORMS.22de820fa41cb7c43f211e03f4657c40&pid=Wdp&w=312&h=172&qlt=90&c=1&rs=1&dpr=1.5&p=0" />
+                    <h4>Technology</h4>
+                </div>
+
+                <div class="imageFilter">
+                    <img class="filterImg"
+                        src="https://th.bing.com/th?id=ORMS.c4aae1ed93e3578c5c430cbbb3f7564f&pid=Wdp&w=312&h=172&qlt=90&c=1&rs=1&dpr=1.5&p=0" />
+                    <h4>Shopping</h4>
+                </div>
+
+                <div class="imageFilter">
+                    <img class="filterImg"
+                        src="https://th.bing.com/th?id=ORMS.81dc9edc87b878bd6675e971c14296df&pid=Wdp&w=312&h=172&qlt=90&c=1&rs=1&dpr=1.5&p=0" />
+                    <h4>Mobile</h4>
+                </div>
+            </div>
+        </div>
+        <div id="allProducts">
+
+        </div>
     </main>
-    </body>
+</body>
+
 </html>
